@@ -1,0 +1,94 @@
+{
+ "items": {
+  "silanol": {
+   "kind": "molecule",
+   "E_Ha": -485.17561317816745,
+   "fmax": 0.000368
+  },
+  "acyclic": {
+   "kind": "molecule",
+   "E_Ha": -3379.956407164153,
+   "fmax": 6e-05
+  },
+  "ring4": {
+   "kind": "molecule",
+   "E_Ha": -2498.74190199606,
+   "fmax": 0.004837
+  },
+  "ring6": {
+   "kind": "molecule",
+   "E_Ha": -3748.1780484106416,
+   "fmax": 0.000413
+  },
+  "rxn3_s0": {
+   "reaction": "rxn3_ring6_elim_33",
+   "kind": "archived",
+   "complex_Ha": -4233.377576046228,
+   "E_Ha": -4233.357050151349,
+   "fmax": 0.000411,
+   "n_negative": 1
+  },
+  "rxn3_reactant": {
+   "reaction": "rxn3_ring6_elim_33",
+   "kind": "archived",
+   "complex_Ha": -4233.377576046228,
+   "E_Ha": -4233.381597078012,
+   "fmax": 0.000217,
+   "n_negative": 0
+  },
+  "rxn1_s0": {
+   "reaction": "rxn1_acyclic_26",
+   "kind": "ts",
+   "complex_Ha": -3865.152414304448,
+   "E_Ha": -3865.0912581085636
+  },
+  "rxn1_reactant": {
+   "reaction": "rxn1_acyclic_26",
+   "kind": "reactant",
+   "complex_Ha": -3865.152414304448,
+   "E_Ha": -3865.152414304448
+  },
+  "rxn2_s2": {
+   "reaction": "rxn2_ring4_open_27",
+   "kind": "ts",
+   "complex_Ha": -2983.9355432397124,
+   "E_Ha": -2983.8997713754206
+  },
+  "rxn2_reactant": {
+   "reaction": "rxn2_ring4_open_27",
+   "kind": "reactant",
+   "complex_Ha": -2983.9355432397124,
+   "E_Ha": -2983.9355432397124
+  },
+  "rxn4_s0": {
+   "reaction": "rxn4_ring6_open_33",
+   "kind": "ts",
+   "complex_Ha": -4233.369250761809,
+   "E_Ha": -4233.318546930844
+  },
+  "rxn4_reactant": {
+   "reaction": "rxn4_ring6_open_33",
+   "kind": "reactant",
+   "complex_Ha": -4233.369250761809,
+   "E_Ha": -4233.369250761809
+  }
+ },
+ "separated": {
+  "rxn1": [
+   "silanol",
+   "acyclic"
+  ],
+  "rxn2": [
+   "silanol",
+   "ring4"
+  ],
+  "rxn3": [
+   "silanol",
+   "ring6"
+  ],
+  "rxn4": [
+   "silanol",
+   "ring6"
+  ]
+ }
+}
